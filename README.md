@@ -1,4 +1,4 @@
-# Zongchang Shou · 寿宗昌 (Jerry)
+# Zongchang Shou (Jerry)
 
 **AI Application Engineer · Frontend Architecture · Full-Stack Delivery**  
 杭州 · Hangzhou, China (Remote-friendly · GMT+8) · [Resume / 在线简历](https://resume.shouzc.site/) · [szc807414589@gmail.com](mailto:szc807414589@gmail.com)
